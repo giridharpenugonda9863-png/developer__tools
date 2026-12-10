@@ -1,1 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Giridhar | Portfolio</title>
 
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #080b18;
+    color: white;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(8,11,24,0.85);
+    backdrop-filter: blur(15px);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #a78bfa;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+section {
+    padding: 100px 8%;
+}
+
+.home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.home h1 {
+    font-size: clamp(40px, 6vw, 65px);
+    margin: 15px 0;
+}
+
+.home h1 span {
+    color: #a78bfa;
+}
+
+.home p {
+    color: #b8bfd1;
+    line-height: 1.8;
+}
+
+.tag {
+    color: #a78bfa;
+    letter-spacing: 3px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 28px;
+    background: linear-gradient(90deg,#7c3aed,#2563eb);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px #7c3aed;
+}
+
+.profile {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg,#7c3aed,#06b6d4);
+    padding: 6px;
+    box-shadow: 0 0 60px #5b21b6;
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #080b18;
+}
+
+.heading {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 45px;
+}
+
+.heading span {
+    color: #a78bfa;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    color: #b8bfd1;
+    line-height: 2;
+    font-size: 18px;
+}
+
+.skills-container,
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: rgba(255,255,255,.05);
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 18px;
+    padding: 30px;
+    transition: .4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #a78bfa;
+    box-shadow: 0 10px 35px #31106b;
+}
+
+.card h3 {
+    color: #a78bfa;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #b8bfd1;
+    line-height: 1.7;
+}
+
+.contact {
+    max-width: 650px;
+    margin: auto;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    background: #151a2e;
+    color: white;
+    border: 1px solid #343b55;
+    border-radius: 10px;
+    outline: none;
+}
+
+.contact textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+.contact button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111528;
+    color: #aaa;
+}
+
+@media(max-width:768px) {
+    header {
+        padding: 15px 5%;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 12px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .profile {
+        width: 220px;
+        height: 220px;
+    }
+
+    section {
+        padding: 90px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">GIRIDHAR.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+
+    <div class="home-content">
+        <div class="tag">WELCOME TO MY PORTFOLIO</div>
+
+        <h1>Hello, I'm <span>Giridhar</span></h1>
+
+        <h2>Future IT Professional</h2>
+
+        <p>
+            I am a B.Tech Information Technology student
+            passionate about programming, web development,
+            technology and innovation.
+            I love creating modern websites and learning
+            new technologies.
+        </p>
+
+        <a href="#contact" class="btn">Let's Connect</a>
+    </div>
+
+    <div class="profile">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeZ6SFd854w7WEpDsbEg5nx2mVSDo_oUVUnmAHMbHiTA&s=10"
+             alt="Profile photo">
+    </div>
+
+</section>
+
+<section id="about">
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <div class="about-content">
+        <p>
+            My name is Giridhar Penugonda.
+            I am pursuing B.Tech in Information Technology.
+            I am interested in web development, programming
+            and emerging technologies.
+
+            My goal is to become a skilled IT professional
+            and develop innovative digital solutions.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="skills-container">
+
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Creating structured and semantic webpages.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Designing beautiful and responsive websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>Adding interactive features to websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>Python</h3>
+            <p>Learning programming and problem solving.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="projects-container">
+
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>A personal website to showcase my profile,
+            skills and achievements.</p>
+        </div>
+
+        <div class="card">
+            <h3>College Website</h3>
+            <p>A modern college website using HTML and CSS.</p>
+        </div>
+
+        <div class="card">
+            <h3>Shopping Website</h3>
+            <p>An online shopping website with a modern design.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <div class="contact">
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button class="btn" type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Giridhar Penugonda | All Rights Reserved</p>
+</footer>
+
+<script>
+document.getElementById("contactForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    alert("Thank you! Your message has been received.");
+
+    this.reset();
+
+});
+</script>
+
+</body>
+</html>
